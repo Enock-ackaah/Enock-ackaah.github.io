@@ -7,8 +7,7 @@ toc: false
 
 ::: {.profile-layout}
 ::: {.profile-card}
-<img src="assets/profile.jpg" class="profile-photo" alt="Enock Kumi Ackaah in the Georgia State University computer lab">
-
+<img src="assets/profile.PNG" alt="Enock Kumi Ackaah in the Georgia State University computer lab">
 # Enock Kumi Ackaah
 
 **Applied Statistician & Biomedical Data Science Researcher**
