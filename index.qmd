@@ -23,9 +23,9 @@ Atlanta, Georgia
 ::: {.profile-content}
 ## Enock Kumi Ackaah
 
-I am an applied statistician and biomedical data science researcher at Georgia State University. My work develops reliable, interpretable, and reproducible machine-learning methods for complex biomedical data.
+I am an applied statistician and researcher at Georgia State University with interdisciplinary research interests in statistical methodology, machine learning, econometrics, and biomedical data science. My work focuses on developing and evaluating reliable, interpretable, and reproducible statistical and computational methods for complex data.
 
-My research focuses on high-dimensional and small-sample prediction, external validation, model calibration, feature-selection stability, and clinically meaningful evaluation.
+My research interests include statistical inference, causal inference, empirical likelihood, Bayesian methods, high-dimensional data analysis, dynamic network models, and machine learning. I am particularly interested in model reliability, uncertainty quantification, predictive modeling, and the application of advanced statistical and machine-learning methods to real-world problems in economics and healthcare.
 
 ## Education
 
