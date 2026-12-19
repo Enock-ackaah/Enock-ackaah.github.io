@@ -6,14 +6,36 @@ page-layout: full
 
 ## Research focus
 
-My research develops and evaluates statistical and machine-learning methods for complex biomedical prediction problems. I am particularly interested in the reliability of models trained with many features and limited samples.
+# Research
 
-- Reliable and explainable artificial intelligence for biomedical prediction
-- Statistical reliability of high-dimensional and small-sample models
-- RNA-sequencing and DNA-methylation analysis
-- Feature-selection stability and explanation reproducibility
-- Model calibration, uncertainty estimation, and external validation
-- Human-supervised AI for healthcare decision support
+Research themes and selected projects in econometrics, causal inference,
+statistical methodology, and machine learning.
+
+## Research Focus
+
+My research interests lie at the intersection of econometrics, statistics,
+and machine learning. I am particularly interested in developing and
+evaluating statistical and computational methods for understanding complex
+economic relationships, identifying causal effects, and improving the
+reliability of inference in high-dimensional and dynamic economic systems.
+
+My research interests include:
+
+- Econometrics and causal inference
+- Dynamic network and panel data models
+- Network endogeneity and peer effects
+- Time series analysis and macroeconomic modeling
+- Generalized Method of Moments (GMM) and instrumental variable methods
+- Empirical likelihood and statistical inference
+- High-dimensional machine learning in economics
+- Transformer architectures and deep learning for econometric modeling
+- Local projections and state-dependent impulse response estimation
+- Model reliability, uncertainty quantification, and statistical validation
+
+My previous research in biomedical data science, high-dimensional
+classification, and statistical model reliability provides a methodological
+foundation for my growing interest in econometrics and quantitative
+economic research.
 
 ## Statistical Reliability of High-Dimensional Breast Cancer RNA-Sequencing Models
 
